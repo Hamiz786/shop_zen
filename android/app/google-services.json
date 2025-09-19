@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "464587737238",
+    "project_id": "shopzen-3ec1e",
+    "storage_bucket": "shopzen-3ec1e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:464587737238:android:f5a17e2fc145c3dc3edab7",
+        "android_client_info": {
+          "package_name": "com.example.shop_zen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIE3TEDVKWIuFRpRAnChHa_V0p76Pa208"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
